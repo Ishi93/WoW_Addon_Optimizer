@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: EmblemOptimizerPro
+## Notes: Helper to track and optimize WotLK emblem usage.
+## Author: Jesus "Bermyk" Moreno
+## Version: 1.0.0
+## SavedVariables: EmblemOptimizerDB
+
+config.lua
+embeds.xml
